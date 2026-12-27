@@ -1,5 +1,6 @@
 # Car Rental OOP Project
 # How to Run the Program?:
+extract zip file named "Car Rental OOP Project compressed zip", 
 copy and paste all the files to desktop and run "CarRentalSystem.java" file to run the program..
 .
 Group Members:
